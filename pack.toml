@@ -1,0 +1,13 @@
+name = "Survival Craft"
+author = "ga4ldelgad0"
+version = "1.3"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "357c58eeac7ec11f615bea45004ff5fb453e48c0223f73c64992920b9734efd9"
+
+[versions]
+forge = "47.4.10"
+minecraft = "1.20.1"
