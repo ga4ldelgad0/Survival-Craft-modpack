@@ -1,0 +1,13 @@
+name = "WATERFrAMES: Multimedia Displays"
+filename = "waterframes-FORGE-mc1.20.1-v2.2.0-beta.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "af51be822bcca9f6f2f8df84ba8420c6681610a9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7954845
+project-id = 834607
